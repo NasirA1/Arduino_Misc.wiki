@@ -3,6 +3,7 @@ Welcome to the Arduino_Misc wiki!
 **Thermostat setup**
 Components
 * Arduino Uno microcontroller
+* Breadboard
 * Temperature Sensor
 * LCD
 * LED
