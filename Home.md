@@ -1,7 +1,7 @@
 Welcome to the Arduino_Misc wiki!
 
 **Digital Thermostat**
-Components
+
 * Arduino Uno microcontroller
 * Breadboard
 * Temperature Sensor
