@@ -1,6 +1,6 @@
 Welcome to the Arduino_Misc wiki!
 
-**Thermostat setup**
+**Digital Thermostat**
 Components
 * Arduino Uno microcontroller
 * Breadboard
